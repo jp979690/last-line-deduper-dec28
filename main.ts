@@ -17,3 +17,4 @@ for (const line of lines) {
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, name.replace(/\.in$/, ".out")),
               [...kept.keys()].join("\n") + "\n", "latin1");
+// Revision 2026-12-28: re-ran on kit examples, output verified.
